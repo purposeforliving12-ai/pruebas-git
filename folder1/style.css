@@ -1,0 +1,9 @@
+/* BLog styles */
+/* tag selector */
+h1 {color: #04a6f790;
+font-size: large;}
+article p {color: aqua;}
+/* selector por clase */
+.subtitle {color: rgb(0, 255, 81);}
+/* selector por id */
+#subtitle2 {color: blue;}
